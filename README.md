@@ -4,12 +4,6 @@
 
 **An intelligent agriculture monitoring solution integrating Drone Technology, Computer Vision, Edge AI, and Android Application Development.**
 
-\<p align="center">   \<img src="docs/images/agrinova-banner.png" alt="Agrinova Project Banner" width="100%"> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=ultralytics&logoColor=black](https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge\&logo=ultralytics\&logoColor=black)" alt="YOLOv8">   \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)" alt="OpenCV">   \<img src="[https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge\&logo=raspberrypi\&logoColor=white)" alt="Raspberry Pi">   \<img src="[https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)" alt="Android"> \</p>
-
----
-
 ## 📌 Overview
 
 **Agrinova** is an AI-powered crop monitoring project designed to help identify visible pest and disease symptoms through image-based analysis.
